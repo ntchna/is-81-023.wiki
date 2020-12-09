@@ -36,8 +36,9 @@ ArchiMate»
 Кореспонденція рахунків у платіжному дорученні по перерахуванню суми на картковий рахунок:  Дт 66 кт 31 
 Проектне рішення – Опис бізнес-сервісу в термінах мови ArchiMate
 Таблиця 1 Типи ПД і їх структура
-[URL=http://piccy.info/view3/14109120/805b91a3acbda7881671a8b60750e1d5/][IMG]http://i.piccy.info/i9/e9da3e875f4476a8d5ad61c60b675b58/1607544478/7033/1409006/1_240.jpg[/IMG][/URL][URL=http://i.piccy.info/a3c/2020-12-09-20-07/i9-14109120/240x132-r][IMG]http://i.piccy.info/a3/2020-12-09-20-07/i9-14109120/240x132-r/i.gif[/IMG][/URL]
+
+![]([URL=http://piccy.info/view3/14109120/805b91a3acbda7881671a8b60750e1d5/][IMG]http://i.piccy.info/i9/e9da3e875f4476a8d5ad61c60b675b58/1607544478/7033/1409006/1_240.jpg[/IMG][/URL][URL=http://i.piccy.info/a3c/2020-12-09-20-07/i9-14109120/240x132-r][IMG]http://i.piccy.info/a3/2020-12-09-20-07/i9-14109120/240x132-r/i.gif[/IMG][/URL])
 
 Рисунок  1 Діаграма бізнес-сервісу обліку МЦ (ArchiMate)
- [URL=http://piccy.info/view3/14109123/25e1adbb3c0c5f93a0088946e073a998/][IMG]http://i.piccy.info/i9/7441894aa4c3e9db93342029c1baff33/1607544551/7117/1409006/2_240.jpg[/IMG][/URL][URL=http://i.piccy.info/a3c/2020-12-09-20-09/i9-14109123/240x193-r][IMG]http://i.piccy.info/a3/2020-12-09-20-09/i9-14109123/240x193-r/i.gif[/IMG][/URL]
+ ![]([URL=http://piccy.info/view3/14109123/25e1adbb3c0c5f93a0088946e073a998/][IMG]http://i.piccy.info/i9/7441894aa4c3e9db93342029c1baff33/1607544551/7117/1409006/2_240.jpg[/IMG][/URL][URL=http://i.piccy.info/a3c/2020-12-09-20-09/i9-14109123/240x193-r][IMG]http://i.piccy.info/a3/2020-12-09-20-09/i9-14109123/240x193-r/i.gif[/IMG][/URL])
 
